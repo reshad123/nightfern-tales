@@ -375,5 +375,11 @@
     "title": "Lighthouse Keeper's Gentle Night",
     "date": "2026-12-09",
     "publish_at": "2026-12-10T19:00:00Z"
+  },
+  {
+    "seed_id": "farm-night",
+    "title": "Moonlit Farm Kitchen Warmth",
+    "date": "2026-12-11",
+    "publish_at": "2026-12-11T19:00:00Z"
   }
 ]
