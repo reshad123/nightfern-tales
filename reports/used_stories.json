@@ -387,5 +387,11 @@
     "title": "Rain\u2011kissed Bookshop at Midnight",
     "date": "2026-12-12",
     "publish_at": "2026-12-12T15:00:00Z"
+  },
+  {
+    "seed_id": "country-inn",
+    "title": "Evening at the Stone Valley Inn",
+    "date": "2026-12-12",
+    "publish_at": "2026-12-13T15:00:00Z"
   }
 ]
