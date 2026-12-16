@@ -405,5 +405,11 @@
     "title": "Moonlit Garden Stroll",
     "date": "2026-12-15",
     "publish_at": "2026-12-15T19:00:00Z"
+  },
+  {
+    "seed_id": "forest-cabin",
+    "title": "Rainy Cabin Comfort",
+    "date": "2026-12-16",
+    "publish_at": "2026-12-16T19:00:00Z"
   }
 ]
