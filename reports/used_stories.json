@@ -411,5 +411,11 @@
     "title": "Rainy Cabin Comfort",
     "date": "2026-12-16",
     "publish_at": "2026-12-16T19:00:00Z"
+  },
+  {
+    "seed_id": "moonlit-lake",
+    "title": "Moonlit Rowboat Drift",
+    "date": "2026-12-16",
+    "publish_at": "2026-12-17T19:00:00Z"
   }
 ]
