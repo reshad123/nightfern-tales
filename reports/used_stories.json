@@ -429,5 +429,11 @@
     "title": "Moonlit Harbor Evening",
     "date": "2026-12-18",
     "publish_at": "2026-12-19T15:00:00Z"
+  },
+  {
+    "seed_id": "lighthouse-night",
+    "title": "Moonlit Lighthouse Comfort",
+    "date": "2026-12-19",
+    "publish_at": "2026-12-20T15:00:00Z"
   }
 ]
